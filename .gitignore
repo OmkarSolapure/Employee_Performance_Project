@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+*.sqlite
+*.db
+
+# Data + outputs (you may want to include CSVs but often large files are excluded)
+data/raw_data.csv
+data/*.csv
+
+# Power BI pbix - usually large; don't push in normal git
+reports/*.pbix
+
+# IDEs
+.vscode/
+*.code-workspace
+.idea/
